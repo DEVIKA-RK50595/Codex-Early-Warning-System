@@ -51,5 +51,9 @@ pip install streamlit numpy
 2.Coefficient Matrix Computation: Python inputs metrics into optimized feature weights derived from training models over 1,500 data points.
 
 3.Threshold Valuation: If probability sweeps past the 55% frustration boundary limit, the UI shifts immediately into warning configurations.
+##screenshots
+<img width="1852" height="906" alt="Screenshot 2026-06-16 201742" src="https://github.com/user-attachments/assets/a97688a8-0ed5-4b4c-92ee-f7c28b50510c" />
+<img width="1001" height="567" alt="Screenshot 2026-06-16 201808" src="https://github.com/user-attachments/assets/eae81041-6286-4f53-a0e7-979989c2bd1e" />
+
 ##License
 This project is licensed under the MIT License - see the LICENSE file for details.
