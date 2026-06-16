@@ -2,8 +2,7 @@
 
 ## Basic Details
 
-**Hosted Project Link:** [https://devika-rk50595-codex-early-warning-system-app-amn1d5.streamlit.app/](https://devika-rk50595-codex-early-warning-system-app-amn1d5.streamlit.app/)  
-
+**Hosted Project Link:** **Hosted Project Link:** [https://codex-early-warning.streamlit.app/](https://codex-early-warning.streamlit.app/)
 ### Project Description:
 CodeX is an ML-driven predictive engine and interactive web dashboard that detects student programming frustration in real-time using behavioral telemetry markers. Think of it as an automated early warning system for computer science educators to spot struggling students instantly before they fall behind.
 
@@ -45,3 +44,12 @@ cd C:\Users\devik\Desktop\Codex_app
 
 # Install project dependencies
 pip install streamlit numpy
+
+##Application Workflow:
+1.Telemetry Capture: User specifies session behaviors (e.g., Language, Code lines, Errors, Commits) via dashboard controls.
+
+2.Coefficient Matrix Computation: Python inputs metrics into optimized feature weights derived from training models over 1,500 data points.
+
+3.Threshold Valuation: If probability sweeps past the 55% frustration boundary limit, the UI shifts immediately into warning configurations.
+##License
+This project is licensed under the MIT License - see the LICENSE file for details.
